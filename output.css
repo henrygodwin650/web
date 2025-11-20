@@ -1,0 +1,51 @@
+a{
+  font-size: 14px;
+  color: white;
+  font-weight: 600;
+}
+a.active{
+  font-size: 14px;
+  color: yellow;
+  font-weight: 600;
+}
+i.active{
+  color: yellow;
+}
+i{
+  color: white;
+  margin-top: -20px;
+}
+
+a:hover{
+  color: yellow;
+  cursor: pointer;
+}
+
+i:hover{
+  color: yellow;
+  cursor: pointer;
+}
+
+.links:hover{
+  text-decoration: underline green;
+  cursor: pointer;
+}
+
+.links{
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100px;
+}
+
+.icon-div:hover{
+  background-color: rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+}
+.icon-div{
+  margin-top: 30px;
+  width:50px;
+  height: 70px;
+  border-radius: 8px;
+}

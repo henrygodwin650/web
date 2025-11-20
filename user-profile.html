@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="user.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <title>User Page</title>
+</head>
+<body>
+
+  <div class="container-fluid p-4 d-flex justify-content-center">
+    <div class="card w-75 bg-white p-2">
+
+      <!-- header -->
+      <header class="shadow rounded" style="background-color: rgb(237, 237, 237);">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="d-flex flex-column justify-content-center align-items-center ps-3 pt-3">
+            <h3 class="text-center fw-bold fs-4">Welcome, User</h3>
+            <p class="text-center" style="font-size: 12px;">Tue 07-Nov-2025</p>
+          </div>
+
+          <div class="d-flex justify-content-evenly align-items-center me-lg-5 me-md-5">
+            <div class="col-sm-5 col-md-8 col-lg-10 me-lg-3 me-md-3 position-relative">
+              <input type="search" placeholder="Search" class="form-control" style="padding-left: 28px;">
+              <i class="fa-solid fa-magnifying-glass position-absolute" style="top: 12px; left: 8px;"></i>
+            </div>
+
+            <div class="text-center d-flex flex-row align-content-center" style="margin-right: -20px;">
+              <i class="fa-regular fa-bell fs-2 text-center mt-2 me-2
+              3"></i>
+              <img src="307ce493-b254-4b2d-8ba4-d12c080d6651.jpg" alt="pic" class="rounded-circle" width="40" height="40">
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <hr class="w-75 align-self-center">
+      
+    <div class="card w-100" style="height: 70px; background: linear-gradient(to right, rgb(133, 179, 252), rgb(211, 145, 145));"></div>
+
+    <div class="d-flex flex-row justify-content-between p-3">
+      <div class="d-flex flex-row">
+        <img src="307ce493-b254-4b2d-8ba4-d12c080d6651.jpg" alt="profile-picture" class="rounded-circle m-3" width="80" height="80">
+        <div class="d-flex flex-column justify-content-center">
+          <h6 class="fw-bold mb-0">User Name</h6>
+          <p class="mb-0">user</p>
+        </div>
+      </div>
+      <div class="mt-4">
+        <button class="btn btn-primary">Edit</button>
+      </div>
+    </div>
+
+    <div class="card-body">
+      <div class="row mb-3 d-flex flex-row justify-content-between">
+        <div class="col-md-6 col-sm-5 col-lg-8 col-xl-8">
+          <h6 class="small" style="font-weight: 500;">First name</h6>
+          <input type="name" class="form-control">
+        </div>
+
+        <div class="col-md-6 col-sm-5 col-lg-8 col-xl-8">
+          <h6 class="small" style="font-weight: 500;">Last name</h6>
+          <input type="name" class="form-control">
+        </div>
+
+        <div class="d-flex flex-row justify-content-between w-100">
+          <div class="col-sm-8">
+            <h6 class="mt-4 small" style="font-weight: 500;">Gender</h6>
+
+            <select class="p-1 rounded col-6" style="font-size: 12px; border: 1px solid #ced4da; background-color: lightgray;">
+              <option value="1" style="font-size: 11px;" selected>Select Gender</option>
+              <option value="2">Female</option>
+              <option value="3">Male</option>
+              <option value="4">Others</option>
+            </select>
+          </div>
+
+          <div class="col-8">
+            <h6 class="mt-4 small" style="font-weight: 500;">Country</h6>
+
+            <select class="p-1 rounded col-6" style="font-size: 12px; border: 1px solid #ced4da; background-color: lightgray;">
+              <option value="1" style="font-size: 11px;" selected>Select Country</option>
+              <option value="2">London</option>
+              <option value="3">USA</option>
+              <option value="4">China</option>
+              <option value="4">England</option>
+              <option value="4">France</option>
+              <option value="4">Chameroon</option>
+              <option value="4">Ghana</option>
+              <option value="4">Indonesia</option>
+              <option value="4">Nigeria</option>
+              <option value="4">South-Africa</option>
+              <option value="4">Chad</option>
+              <option value="4">North-Korea</option>
+              <option value="4">Japan</option>
+              <option value="4">Lybia</option>
+              <option value="4">India</option>
+              <option value="4">Morocco</option>
+              <option value="4">Finland</option>
+              <option value="4">Germany</option>
+              <option value="4">Egypt</option>
+              <option value="4">Canada</option>
+              <option value="4">Saudi-Arabia</option>
+              <option value="4">Portugal</option>
+              <option value="4">Isreal</option>
+              <option value="4">Russia</option>
+              <option value="4">Iraq</option>
+              <option value="4">Dubai</option>
+              <option value="4">UAE</option>
+            </select>
+          </div>
+        </div>
+
+        
+      <div class="col-sm-8 mb-3">
+        <h6 class="mt-4 small" style="font-weight: 500;">Language</h6>
+
+        <select class="p-1 rounded col-6" style="font-size: 12px; border: 1px solid #ced4da; background-color: lightgray;">
+          <option value="1" style="font-size: 11px;" selected>Select Language</option>
+          <option value="2">English</option>
+          <option value="3">Spanish</option>
+          <option value="4">French</option>
+          <option value="5">Japanese</option>
+          <option value="6">Igbo</option>
+          <option value="7">Arabic</option>
+          <option value="8">Others</option>
+        </select>
+      </div>
+
+      <hr>
+
+      <div>
+        <p class="fw-bold">My Email Address</p>
+      </div>
+
+      <div class="mt-1">
+        <i class="fa-solid fa-envelope text-success text-center pt-2 rounded-circle" style="background-color: #ced4da; width: 30px; height: 30px;"></i>
+        <p type="button" class="btn btn-outline-success fs-6 mt-2">Add Email Address</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
